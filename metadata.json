@@ -1,0 +1,6 @@
+{
+  "name": "Apollo MindCare — MHC-PMS Health Portal",
+  "description": "Mental Health Care Patient Management System (MHC-PMS) with Java 17 Swing source architecture and interactive 4-role clinical portal simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
